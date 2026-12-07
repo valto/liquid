@@ -34,6 +34,10 @@ Capability Economics first excludes paths that fail required quality, authority,
 
 This guide identifies architectural questions. It does not interpret a jurisdiction's law. Applying the framework in a regulated setting requires the actual obligations and evidence relevant to that setting.
 
+## Define the terms of selected information exchange
+
+[Personal Information Economics](https://valto.github.io/liquid/whitepapers/personal-information-economics/) proposes the originator as primary beneficiary while respecting co-creation and other interests. Define what is contributed, to whom, for what use and retention, and what result returns. Analysis permission does not authorize disclosure. A useful benchmark need not require the person's full archive.
+
 ## A short reading path
 
 @@READING@@

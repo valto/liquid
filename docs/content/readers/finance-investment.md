@@ -22,11 +22,11 @@ A staged approach may deliver feasible value while uncertainty is resolved, then
 
 An implementation can be deployed yet underused or fail to deliver a promised outcome. Reversing it may require a second transition and reconciliation. The paper distinguishes these mechanisms and source populations; it does not provide a universal software failure rate or a standard reversal multiplier.
 
-## Value the transition and continuing support
+## Value transitions, support and information access
 
-The Continuous Intelligence companion gives familiar workflows and stable operations explicit value. A new final state can be attractive while its transition destroys part of the expected benefit. Include retraining, disruption, switching and absorption capacity in the comparison.
+The Continuous Intelligence companion gives stable operations and familiar work value. Include retraining, disruption, switching and absorption capacity. Parallel versions add compatibility, security, assurance and upkeep. Compare release, adoption and retirement separately; the qualitative change categories belong once in the lifecycle model. Token savings or adoption alone do not establish net value.
 
-Parallel versions may preserve value for different cohorts, but add compatibility, security, assurance and upkeep. Compare release, adoption and retirement separately. The companion's change heuristic is qualitative; its categories belong once in the existing lifecycle model. Reduced tokens or feature adoption alone do not establish net value.
+[Personal Information Economics](https://valto.github.io/liquid/whitepapers/personal-information-economics/) adds reuse across jobs and possible subscription dependence on accumulated history. Allocate shared costs consistently. Distinguish execution, storage or readiness, and the cost of leaving. Examine useful export, reconstruction, recovery and support; payment alone cannot diagnose value.
 
 ## Make uncertainty inspectable
 
@@ -41,6 +41,7 @@ The optional decision record can structure this assessment. The framework's calc
 3. [Liquid Software: The Economics of Execution — Version 3.0](https://valto.github.io/liquid/whitepapers/economics-of-execution/v3/). Read the worked costs and value scenarios.
 4. [Stability-Aware Evolution](https://valto.github.io/liquid/concepts/stability-aware-evolution/). Account for the path to improvement and continuing support.
 5. [Continuous Intelligence, Adaptive Evolution, and Stable Experience](https://valto.github.io/liquid/whitepapers/continuous-intelligence/). Read chapter 4 and the measurement limits.
+6. [Personal Information Economics](https://valto.github.io/liquid/concepts/personal-information-economics/). Examine shared resources, service utility and information access.
 
 ## Questions to explore
 

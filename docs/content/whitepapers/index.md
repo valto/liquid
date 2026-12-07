@@ -16,6 +16,10 @@ The [33-page version 3.0](https://valto.github.io/liquid/whitepapers/economics-o
 
 [Continuous Intelligence, Adaptive Evolution, and Stable Experience](https://valto.github.io/liquid/whitepapers/continuous-intelligence/) is the supplied 18-page companion, version 1.0, dated 28 November 2026. Its complete PDF, page-separated transcription, original Markdown, three SVG diagrams and source ZIP are retained together. It adds the temporal dimension: how systems review, learn, introduce alternatives and preserve familiar experiences.
 
+## Personal information and intelligence
+
+[The Economics of Personal Information and Intelligence](https://valto.github.io/liquid/whitepapers/personal-information-economics/) is the supplied six-page conceptual whitepaper dated December 2026, without an exact day or source version. Read its unchanged original and full transcription, the related [Personal Information Economics concept](https://valto.github.io/liquid/concepts/personal-information-economics/), or the [individuals and personal agents guide](https://valto.github.io/liquid/readers/individuals-personal-agents/). It adds personal reuse, complementary information-value mechanisms, selected exchange and information dependency. Source edition and actual website publication remain distinct.
+
 ## Six further concept research papers
 
 These AI-assisted companion papers develop independently useful aspects of the new source. Their research-draft status and same-origin relationship remain explicit. They supplement the sixteen existing drafts, whose text and PDF versions remain retained.

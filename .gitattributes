@@ -12,3 +12,6 @@ docs/content/whitepapers/continuous-intelligence/original-transcript.txt -whites
 # The supplied Markdown retains intentional two-space line breaks verbatim.
 whitepapers/continuous-intelligence/source/paper.md -whitespace
 docs/whitepapers/continuous-intelligence/source/paper.md -whitespace
+
+whitepapers/personal-information-economics/original-transcript.txt -whitespace
+docs/content/whitepapers/personal-information-economics/original-transcript.txt -whitespace

@@ -24,6 +24,10 @@ The Continuous Intelligence companion adds persistent understanding: retain evid
 
 The Optivian example describes maintained deal context and selective access to originals. Its token reduction is vendor-reported, not an independently validated universal advantage. Preparation, updates, coverage and answer quality remain part of the comparison. Repetition may justify selective caching rather than complete extraction.
 
+## Connect personal context and collective comparison
+
+[Personal Information Economics](https://valto.github.io/liquid/whitepapers/personal-information-economics/) distinguishes connections within one person's history from comparisons across people. A returned benchmark can enrich personal understanding. A useful extraction may omit context; preserve its basis and treat new explanations as hypotheses. Potential future usefulness remains subject to retention purpose, rights and costs.
+
 ## Examine a changing question
 
 Imagine a team initially asking for dates from a document collection, then asking which decisions changed and why. Preserved originals can support the second inquiry; a date-only index cannot reconstruct discarded reasoning. New interpretations should remain attributable to their sources and expose gaps instead of inventing certainty.

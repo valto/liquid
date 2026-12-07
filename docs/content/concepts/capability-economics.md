@@ -142,6 +142,12 @@ Reuse can justify specialization across different activities. V3 page 28 assumes
 
 Choose a meaningful unit of purpose and contract, rather than the smallest possible code fragment. Interface, versioning, discovery and dependency overhead can outweigh reuse. Compare attributable owned-model capacity with hosted execution over actual utilization, assurance and maintenance. Idle capacity is not universally free, and local placement alone does not establish privacy or reliability.
 
+## Personal reuse and information continuity
+
+The [Personal Information Economics paper](https://valto.github.io/liquid/whitepapers/personal-information-economics/) extends the comparison to shared information, intelligence, skills and infrastructure across different personal jobs. Compare a shared environment with separate solutions for comparable accepted outcomes over the same horizon. Allocate setup, permissions, upkeep and recovery once across the assessed portfolio; include coordination costs and avoid treating idle capacity as free. Scale and scope can benefit both people and organizations.
+
+A subscription may provide active execution, secure storage or readiness. Continued payment may also protect access to accumulated history or avoid transition risks. Compare these benefits with export quality, source accessibility, switching, reconstruction and continuing support. Retention alone does not distinguish utility from dependency. These are possible mechanisms, not measured market prevalence.
+
 ## A measurable operating loop
 
 1. Define the capability, commitments, beneficiaries and relevant horizon.

@@ -5,6 +5,7 @@ Liquid Software asks how information, human decisions and meaningful capabilitie
 Each guide explains the implications for its reader, a concrete situation, the limits of the proposal and a short reading path. You can read it yourself, print it, or give its tailored prompt to your agent. The guides share the same concepts and source papers; a different perspective changes the explanation, not the underlying definitions.
 
 - [General understanding](https://valto.github.io/liquid/readers/general/): Understand the foundations, how the ideas fit together and what remains to be tested.
+- [Individuals and personal agents](https://valto.github.io/liquid/readers/individuals-personal-agents/): Understand lifetime information value, useful views, selected comparisons and changing tools while keeping your information useful.
 - [Business leaders](https://valto.github.io/liquid/readers/business-leaders/): Examine earlier accepted value, durable organizational knowledge, delegation and the ability to change direction.
 - [Finance and investment](https://valto.github.io/liquid/readers/finance-investment/): Compare feasible strategies using future demand, timing, full lifecycle costs, uncertainty and reversibility.
 - [Product and engineering](https://valto.github.io/liquid/readers/product-engineering/): Understand stable meaning, evolving contracts, contextual interfaces and selective agent, software and hybrid realizations.

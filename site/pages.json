@@ -6,13 +6,13 @@
     "base_path": "/liquid/",
     "repository": "https://github.com/valto/liquid",
     "status": "published",
-    "version": "0.4.0",
-    "publication_date": "2026-11-28",
+    "version": "0.5.0",
+    "publication_date": "2026-12-07",
     "content_license": "https://creativecommons.org/licenses/by/4.0/",
     "code_license": "MIT",
     "first_publication_date": "2026-11-26",
-    "previous_version": "0.3.0",
-    "previous_publication_date": "2026-11-27"
+    "previous_version": "0.4.0",
+    "previous_publication_date": "2026-11-28"
   },
   "pages": [
     {
@@ -24,35 +24,40 @@
       "markdown": "content/README.md",
       "kind": "guide",
       "status": "published",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "origin_date": null,
-      "publication_date": "2026-11-28",
-      "modified": "2026-11-28",
-      "previous_version": "0.3.0",
-      "previous_publication_date": "2026-11-27",
-      "content_license": "https://creativecommons.org/licenses/by/4.0/"
+      "publication_date": "2026-12-07",
+      "modified": "2026-12-07",
+      "previous_version": "0.4.0",
+      "previous_publication_date": "2026-11-28",
+      "content_license": "https://creativecommons.org/licenses/by/4.0/",
+      "revision_source": {
+        "source_id": "S55",
+        "edition": null,
+        "edition_date": "2026-12"
+      }
     },
     {
       "id": "CONCEPTS",
       "path": "concepts/",
       "title": "Core concepts",
-      "description": "Fifteen independently useful concepts connect information continuity, adaptive experiences, capability economics, purposeful learning, parallel evolution and outcome verification.",
+      "description": "Sixteen independently useful concepts connect information continuity, personal and capability economics, adaptive experience, purposeful learning and verified outcomes.",
       "source": "CONCEPTS.md",
       "markdown": "content/CONCEPTS.md",
       "kind": "guide",
       "status": "published",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "origin_date": null,
-      "publication_date": "2026-11-28",
-      "modified": "2026-11-28",
+      "publication_date": "2026-12-07",
+      "modified": "2026-12-07",
       "collection": "concept",
-      "previous_version": "0.3.0",
-      "previous_publication_date": "2026-11-27",
+      "previous_version": "0.4.0",
+      "previous_publication_date": "2026-11-28",
       "content_license": "https://creativecommons.org/licenses/by/4.0/",
       "revision_source": {
-        "source_id": "S42",
-        "edition": "1.0",
-        "edition_date": "2026-11-28"
+        "source_id": "S55",
+        "edition": null,
+        "edition_date": "2026-12"
       }
     },
     {
@@ -64,10 +69,10 @@
       "markdown": "content/concepts/liquid-software.md",
       "kind": "concept",
       "status": "research-draft",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "origin_date": null,
-      "publication_date": "2026-11-28",
-      "modified": "2026-11-28",
+      "publication_date": "2026-12-07",
+      "modified": "2026-12-07",
       "definition": "Implementations emerge, adapt, stabilize and retire around actual needs, within durable semantics and human-defined boundaries.",
       "thesis": "Separate useful capabilities from the lifetime of any particular implementation.",
       "principles": [
@@ -83,7 +88,8 @@
         "adaptive-interface",
         "self-optimizing-system",
         "capability-economics",
-        "parallel-realizations"
+        "parallel-realizations",
+        "personal-information-economics"
       ],
       "related_papers": [
         "04"
@@ -118,14 +124,21 @@
           "status": "published",
           "url": "https://valto.github.io/liquid/whitepapers/continuous-intelligence/",
           "publication_date": "2026-11-28"
+        },
+        {
+          "id": "personal-information-economics-original",
+          "source_version": null,
+          "status": "published",
+          "url": "https://valto.github.io/liquid/whitepapers/personal-information-economics/",
+          "publication_date": "2026-12-07"
         }
       ],
-      "previous_version": "0.2.0",
-      "previous_publication_date": "2026-11-27",
+      "previous_version": "0.3.0",
+      "previous_publication_date": "2026-11-28",
       "revision_source": {
-        "source_id": "S42",
-        "edition": "1.0",
-        "edition_date": "2026-11-28"
+        "source_id": "S55",
+        "edition": null,
+        "edition_date": "2026-12"
       },
       "content_license": "https://creativecommons.org/licenses/by/4.0/"
     },
@@ -203,10 +216,10 @@
       "markdown": "content/concepts/capture-for-unknown-future-value.md",
       "kind": "concept",
       "status": "research-draft",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "origin_date": null,
-      "publication_date": "2026-11-27",
-      "modified": "2026-11-27",
+      "publication_date": "2026-12-07",
+      "modified": "2026-12-07",
       "definition": "Preserve appropriate source richness before anticipated questions determine the full extent of what remains.",
       "thesis": "Future questions can benefit from appropriate source richness that present task models would discard.",
       "principles": [
@@ -219,7 +232,8 @@
       "related_concepts": [
         "adaptive-information-retrieval",
         "documentation-as-foundations",
-        "capability-economics"
+        "capability-economics",
+        "personal-information-economics"
       ],
       "related_papers": [
         "06"
@@ -247,15 +261,23 @@
           "version": "2.0",
           "status": "published",
           "url": "https://valto.github.io/liquid/whitepapers/economics-of-execution/"
+        },
+        {
+          "id": "personal-information-economics-original",
+          "source_version": null,
+          "status": "published",
+          "url": "https://valto.github.io/liquid/whitepapers/personal-information-economics/",
+          "publication_date": "2026-12-07"
         }
       ],
-      "previous_version": "0.1.0",
-      "previous_publication_date": "2026-11-26",
+      "previous_version": "0.2.0",
+      "previous_publication_date": "2026-11-27",
       "revision_source": {
-        "source_id": "S32",
-        "edition": "2.0",
-        "edition_date": "2026-11-27"
-      }
+        "source_id": "S55",
+        "edition": null,
+        "edition_date": "2026-12"
+      },
+      "content_license": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
       "id": "adaptive-information-retrieval",
@@ -266,10 +288,10 @@
       "markdown": "content/concepts/adaptive-information-retrieval.md",
       "kind": "concept",
       "status": "research-draft",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "origin_date": null,
-      "publication_date": "2026-11-28",
-      "modified": "2026-11-28",
+      "publication_date": "2026-12-07",
+      "modified": "2026-12-07",
       "definition": "Interpret emerging questions and evolve retrieval structures around observed needs while preserving source evidence and agreed meaning.",
       "thesis": "Retrieval structures can change with emerging questions without turning their answers into authoritative source information.",
       "principles": [
@@ -283,7 +305,8 @@
         "capture-for-unknown-future-value",
         "self-optimizing-system",
         "capability-economics",
-        "layered-intelligence-cycles"
+        "layered-intelligence-cycles",
+        "personal-information-economics"
       ],
       "related_papers": [
         "07"
@@ -325,14 +348,21 @@
           "status": "published",
           "url": "https://valto.github.io/liquid/whitepapers/continuous-intelligence/",
           "publication_date": "2026-11-28"
+        },
+        {
+          "id": "personal-information-economics-original",
+          "source_version": null,
+          "status": "published",
+          "url": "https://valto.github.io/liquid/whitepapers/personal-information-economics/",
+          "publication_date": "2026-12-07"
         }
       ],
-      "previous_version": "0.3.0",
-      "previous_publication_date": "2026-11-27",
+      "previous_version": "0.4.0",
+      "previous_publication_date": "2026-11-28",
       "revision_source": {
-        "source_id": "S42",
-        "edition": "1.0",
-        "edition_date": "2026-11-28"
+        "source_id": "S55",
+        "edition": null,
+        "edition_date": "2026-12"
       },
       "content_license": "https://creativecommons.org/licenses/by/4.0/"
     },
@@ -607,7 +637,7 @@
       "source": "concepts/capability-economics.md",
       "markdown": "content/concepts/capability-economics.md",
       "kind": "concept",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "definition": "Compare feasible ways of fulfilling a capability by the risk-adjusted cumulative net value they deliver over time, including their full lifecycle and the flexibility they retain or remove.",
       "thesis": "Choose realizations and their timing through informed comparison of full value rather than runtime price or a presumed maturity progression.",
       "principles": [
@@ -625,7 +655,8 @@
         "adaptive-information-retrieval",
         "capture-for-unknown-future-value",
         "stability-aware-evolution",
-        "reasoning-compilation"
+        "reasoning-compilation",
+        "personal-information-economics"
       ],
       "related_papers": [
         "02",
@@ -665,6 +696,13 @@
           "status": "published",
           "url": "https://valto.github.io/liquid/whitepapers/continuous-intelligence/",
           "publication_date": "2026-11-28"
+        },
+        {
+          "id": "personal-information-economics-original",
+          "source_version": null,
+          "status": "published",
+          "url": "https://valto.github.io/liquid/whitepapers/personal-information-economics/",
+          "publication_date": "2026-12-07"
         }
       ],
       "conceptual_source_document": {
@@ -674,16 +712,16 @@
         "prior_source_id": "S32"
       },
       "origin_date": null,
-      "publication_date": "2026-11-28",
-      "modified": "2026-11-28",
+      "publication_date": "2026-12-07",
+      "modified": "2026-12-07",
       "status": "research-draft",
-      "previous_version": "0.2.0",
-      "previous_publication_date": "2026-11-27",
+      "previous_version": "0.3.0",
+      "previous_publication_date": "2026-11-28",
       "content_license": "https://creativecommons.org/licenses/by/4.0/",
       "revision_source": {
-        "source_id": "S42",
-        "edition": "1.0",
-        "edition_date": "2026-11-28"
+        "source_id": "S55",
+        "edition": null,
+        "edition_date": "2026-12"
       }
     },
     {
@@ -695,17 +733,17 @@
       "markdown": "content/architecture/overview.md",
       "kind": "guide",
       "status": "published",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "origin_date": null,
-      "publication_date": "2026-11-28",
-      "modified": "2026-11-28",
-      "previous_version": "0.1.0",
-      "previous_publication_date": "2026-11-26",
+      "publication_date": "2026-12-07",
+      "modified": "2026-12-07",
+      "previous_version": "0.2.0",
+      "previous_publication_date": "2026-11-28",
       "content_license": "https://creativecommons.org/licenses/by/4.0/",
       "revision_source": {
-        "source_id": "S42",
-        "edition": "1.0",
-        "edition_date": "2026-11-28"
+        "source_id": "S55",
+        "edition": null,
+        "edition_date": "2026-12"
       }
     },
     {
@@ -717,17 +755,17 @@
       "markdown": "content/PRINCIPLES.md",
       "kind": "guide",
       "status": "published",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "origin_date": null,
-      "publication_date": "2026-11-28",
-      "modified": "2026-11-28",
-      "previous_version": "0.2.0",
-      "previous_publication_date": "2026-11-27",
+      "publication_date": "2026-12-07",
+      "modified": "2026-12-07",
+      "previous_version": "0.3.0",
+      "previous_publication_date": "2026-11-28",
       "content_license": "https://creativecommons.org/licenses/by/4.0/",
       "revision_source": {
-        "source_id": "S42",
-        "edition": "1.0",
-        "edition_date": "2026-11-28"
+        "source_id": "S55",
+        "edition": null,
+        "edition_date": "2026-12"
       }
     },
     {
@@ -739,17 +777,17 @@
       "markdown": "content/GLOSSARY.md",
       "kind": "guide",
       "status": "published",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "origin_date": null,
-      "publication_date": "2026-11-28",
-      "modified": "2026-11-28",
-      "previous_version": "0.3.0",
-      "previous_publication_date": "2026-11-27",
+      "publication_date": "2026-12-07",
+      "modified": "2026-12-07",
+      "previous_version": "0.4.0",
+      "previous_publication_date": "2026-11-28",
       "content_license": "https://creativecommons.org/licenses/by/4.0/",
       "revision_source": {
-        "source_id": "S42",
-        "edition": "1.0",
-        "edition_date": "2026-11-28"
+        "source_id": "S55",
+        "edition": null,
+        "edition_date": "2026-12"
       }
     },
     {
@@ -761,17 +799,17 @@
       "markdown": "content/research/related-work.md",
       "kind": "guide",
       "status": "published",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "origin_date": null,
-      "publication_date": "2026-11-28",
-      "modified": "2026-11-28",
-      "previous_version": "0.1.0",
-      "previous_publication_date": "2026-11-26",
+      "publication_date": "2026-12-07",
+      "modified": "2026-12-07",
+      "previous_version": "0.2.0",
+      "previous_publication_date": "2026-11-28",
       "content_license": "https://creativecommons.org/licenses/by/4.0/",
       "revision_source": {
-        "source_id": "S42",
-        "edition": "1.0",
-        "edition_date": "2026-11-28"
+        "source_id": "S55",
+        "edition": null,
+        "edition_date": "2026-12"
       }
     },
     {
@@ -783,17 +821,17 @@
       "markdown": "content/about.md",
       "kind": "guide",
       "status": "published",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "origin_date": null,
-      "publication_date": "2026-11-28",
-      "modified": "2026-11-28",
-      "previous_version": "0.3.0",
-      "previous_publication_date": "2026-11-27",
+      "publication_date": "2026-12-07",
+      "modified": "2026-12-07",
+      "previous_version": "0.4.0",
+      "previous_publication_date": "2026-11-28",
       "content_license": "https://creativecommons.org/licenses/by/4.0/",
       "revision_source": {
-        "source_id": "S42",
-        "edition": "1.0",
-        "edition_date": "2026-11-28"
+        "source_id": "S55",
+        "edition": null,
+        "edition_date": "2026-12"
       }
     },
     {
@@ -868,23 +906,23 @@
       "id": "whitepapers-index",
       "path": "whitepapers/",
       "title": "Whitepaper Library",
-      "description": "The original umbrella synthesis and sixteen independently useful complete research drafts, with source text and PDFs.",
+      "description": "Original conceptual papers, sixteen research drafts and six further concept papers, with source text, PDFs and personal information economics.",
       "source": "whitepapers/index.md",
       "markdown": "content/whitepapers/index.md",
       "kind": "guide",
       "status": "published",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "origin_date": null,
-      "publication_date": "2026-11-28",
-      "modified": "2026-11-28",
+      "publication_date": "2026-12-07",
+      "modified": "2026-12-07",
       "collection": "draft",
-      "previous_version": "0.3.0",
-      "previous_publication_date": "2026-11-27",
+      "previous_version": "0.4.0",
+      "previous_publication_date": "2026-11-28",
       "content_license": "https://creativecommons.org/licenses/by/4.0/",
       "revision_source": {
-        "source_id": "S42",
-        "edition": "1.0",
-        "edition_date": "2026-11-28"
+        "source_id": "S55",
+        "edition": null,
+        "edition_date": "2026-12"
       }
     },
     {
@@ -1224,10 +1262,10 @@
       "markdown": "content/readers/general.md",
       "kind": "reader",
       "status": "reader-guide",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "origin_date": null,
-      "publication_date": "2026-11-28",
-      "modified": "2026-11-28",
+      "publication_date": "2026-12-07",
+      "modified": "2026-12-07",
       "reader": {
         "slug": "general",
         "label": "General understanding",
@@ -1258,11 +1296,69 @@
         ]
       },
       "content_license": "https://creativecommons.org/licenses/by/4.0/",
-      "previous_version": "0.1.0",
+      "previous_version": "0.2.0",
       "revision_source": {
-        "source_id": "S42",
-        "edition": "1.0",
-        "edition_date": "2026-11-28"
+        "source_id": "S55",
+        "edition": null,
+        "edition_date": "2026-12"
+      },
+      "previous_publication_date": "2026-11-28"
+    },
+    {
+      "origin_date": null,
+      "publication_date": "2026-12-07",
+      "modified": "2026-12-07",
+      "content_license": "https://creativecommons.org/licenses/by/4.0/",
+      "id": "reader-individuals-personal-agents",
+      "path": "readers/individuals-personal-agents/",
+      "title": "Liquid Software for individuals and personal agents",
+      "description": "Understand lifetime information value, useful views, selected comparisons and changing tools while keeping your information useful.",
+      "source": "readers/individuals-personal-agents.md",
+      "markdown": "content/readers/individuals-personal-agents.md",
+      "kind": "reader",
+      "status": "reader-guide",
+      "version": "0.1.0",
+      "revision_source": {
+        "source_id": "S55",
+        "edition": null,
+        "edition_date": "2026-12"
+      },
+      "reader": {
+        "slug": "individuals-personal-agents",
+        "label": "Individuals and personal agents",
+        "perspective": "an individual considering their own information, applications and personal agents",
+        "question": "How can my information remain useful across my life while my applications, services and agents change?",
+        "focus": [
+          "Lifetime source continuity, personal reuse and complete costs across different jobs.",
+          "Purpose-specific views, personal connections and collective comparisons with evidence limits.",
+          "Actual sharing authority, selected exchanges, information access and the costs of changing tools."
+        ],
+        "reading": [
+          {
+            "id": "personal-information-economics",
+            "why": "Understand the personal value mechanisms and their qualifications."
+          },
+          {
+            "id": "capture-for-unknown-future-value",
+            "why": "Preserve appropriate source context for later questions."
+          },
+          {
+            "id": "liquid-software",
+            "why": "Separate information continuity from implementation choices."
+          },
+          {
+            "id": "capability-economics",
+            "why": "Compare feasible alternatives and full costs."
+          },
+          {
+            "id": "degrees-of-decision-freedom",
+            "why": "Respect delegated choices and reserved sharing decisions."
+          },
+          {
+            "id": "personal-information-economics-original",
+            "why": "Read the complete six-page source and its stated scope."
+          }
+        ]
       }
     },
     {
@@ -1324,10 +1420,10 @@
       "markdown": "content/readers/finance-investment.md",
       "kind": "reader",
       "status": "reader-guide",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "origin_date": null,
-      "publication_date": "2026-11-28",
-      "modified": "2026-11-28",
+      "publication_date": "2026-12-07",
+      "modified": "2026-12-07",
       "reader": {
         "slug": "finance-investment",
         "label": "Finance and investment",
@@ -1358,16 +1454,21 @@
           {
             "id": "continuous-intelligence",
             "why": "Read chapter 4 and the measurement limits."
+          },
+          {
+            "id": "personal-information-economics",
+            "why": "Examine shared resources, service utility and information access."
           }
         ]
       },
       "content_license": "https://creativecommons.org/licenses/by/4.0/",
-      "previous_version": "0.1.0",
+      "previous_version": "0.2.0",
       "revision_source": {
-        "source_id": "S42",
-        "edition": "1.0",
-        "edition_date": "2026-11-28"
-      }
+        "source_id": "S55",
+        "edition": null,
+        "edition_date": "2026-12"
+      },
+      "previous_publication_date": "2026-11-28"
     },
     {
       "id": "reader-product-engineering",
@@ -1432,10 +1533,10 @@
       "markdown": "content/readers/data-knowledge.md",
       "kind": "reader",
       "status": "reader-guide",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "origin_date": null,
-      "publication_date": "2026-11-28",
-      "modified": "2026-11-28",
+      "publication_date": "2026-12-07",
+      "modified": "2026-12-07",
       "reader": {
         "slug": "data-knowledge",
         "label": "Data and knowledge",
@@ -1462,16 +1563,21 @@
           {
             "id": "continuous-intelligence",
             "why": "Read sections 2.2 and 7.3 and their vendor-evidence limits."
+          },
+          {
+            "id": "personal-information-economics",
+            "why": "Connect useful views, personal context and collective comparison."
           }
         ]
       },
       "content_license": "https://creativecommons.org/licenses/by/4.0/",
-      "previous_version": "0.1.0",
+      "previous_version": "0.2.0",
       "revision_source": {
-        "source_id": "S42",
-        "edition": "1.0",
-        "edition_date": "2026-11-28"
-      }
+        "source_id": "S55",
+        "edition": null,
+        "edition_date": "2026-12"
+      },
+      "previous_publication_date": "2026-11-28"
     },
     {
       "id": "reader-governance-policy",
@@ -1482,10 +1588,10 @@
       "markdown": "content/readers/governance-policy.md",
       "kind": "reader",
       "status": "reader-guide",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "origin_date": null,
-      "publication_date": "2026-11-28",
-      "modified": "2026-11-28",
+      "publication_date": "2026-12-07",
+      "modified": "2026-12-07",
       "reader": {
         "slug": "governance-policy",
         "label": "Governance and policy",
@@ -1512,16 +1618,21 @@
           {
             "id": "continuous-intelligence",
             "why": "Read sections 4.3, 6.3, 9.2 and scenario D."
+          },
+          {
+            "id": "personal-information-economics",
+            "why": "Define beneficiary, contributed information, permitted uses and retention."
           }
         ]
       },
       "content_license": "https://creativecommons.org/licenses/by/4.0/",
-      "previous_version": "0.1.0",
+      "previous_version": "0.2.0",
       "revision_source": {
-        "source_id": "S42",
-        "edition": "1.0",
-        "edition_date": "2026-11-28"
-      }
+        "source_id": "S55",
+        "edition": null,
+        "edition_date": "2026-12"
+      },
+      "previous_publication_date": "2026-11-28"
     },
     {
       "id": "reader-research-education",
@@ -1870,14 +1981,13 @@
       "description": "Connect signals, decisions and execution to whether the beneficiary’s original need improved.",
       "source": "concepts/outcome-verification.md",
       "markdown": "content/concepts/outcome-verification.md",
-      "pdf": "concepts/outcome-verification/v0.1.0.pdf",
       "kind": "concept",
       "status": "research-draft",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "origin_date": null,
-      "publication_date": "2026-11-28",
-      "modified": "2026-11-28",
-      "source_edition_date": "2026-11-28",
+      "publication_date": "2026-12-07",
+      "modified": "2026-12-07",
+      "source_edition_date": "2026-12-07",
       "content_license": "https://creativecommons.org/licenses/by/4.0/",
       "definition": "Examine whether the beneficiary's original need improved after action, preserving the connection between signals, decisions, execution and lived results.",
       "thesis": "Completed work is partial evidence; verify the original need.",
@@ -1891,7 +2001,8 @@
       "related_concepts": [
         "layered-intelligence-cycles",
         "meta-learning",
-        "stability-aware-evolution"
+        "stability-aware-evolution",
+        "personal-information-economics"
       ],
       "related_papers": [],
       "related_external_work": [],
@@ -1902,14 +2013,24 @@
           "status": "published",
           "url": "https://valto.github.io/liquid/whitepapers/continuous-intelligence/",
           "publication_date": "2026-11-28"
+        },
+        {
+          "id": "personal-information-economics-original",
+          "source_version": null,
+          "status": "published",
+          "url": "https://valto.github.io/liquid/whitepapers/personal-information-economics/",
+          "publication_date": "2026-12-07"
         }
       ],
       "revision_source": {
-        "source_id": "S42",
-        "edition": "1.0",
-        "edition_date": "2026-11-28"
+        "source_id": "S55",
+        "edition": null,
+        "edition_date": "2026-12"
       },
-      "citation": "Loikkanen, Valto (conceptual source). Outcome Verification. AI-assisted concept research paper, version 0.1.0, 28 November 2026."
+      "citation": "Loikkanen, Valto (conceptual source). Outcome Verification. AI-assisted concept research paper, version 0.2.0, 7 December 2026.",
+      "previous_version": "0.1.0",
+      "previous_publication_date": "2026-11-28",
+      "pdf": "concepts/outcome-verification/v0.2.0.pdf"
     },
     {
       "id": "continuous-intelligence",
@@ -1969,6 +2090,114 @@
       "attribution": "Conceptual source: Valto Loikkanen · Supplied original source",
       "citation": "Loikkanen, Valto (conceptual source). Liquid Software: Continuous Intelligence, Adaptive Evolution, and Stable Experience. Companion whitepaper, version 1.0, 28 November 2026.",
       "mode": "source-markdown"
+    },
+    {
+      "origin_date": null,
+      "publication_date": "2026-12-07",
+      "modified": "2026-12-07",
+      "content_license": "https://creativecommons.org/licenses/by/4.0/",
+      "id": "personal-information-economics",
+      "path": "concepts/personal-information-economics/",
+      "title": "Personal Information Economics",
+      "description": "Examine personal information value, reuse across jobs, complementary collective insights, selected exchange and continuity across tools.",
+      "source": "concepts/personal-information-economics.md",
+      "markdown": "content/concepts/personal-information-economics.md",
+      "kind": "concept",
+      "status": "research-draft",
+      "version": "0.1.0",
+      "source_edition_date": "2026-12",
+      "definition": "Examine the value, costs, dependencies and governing interests involved in retaining, connecting, deriving, using and selectively sharing a person's information across different needs and over time, independently of a particular software implementation.",
+      "thesis": "Personal information can retain useful options across changing needs and implementations, within appropriate rights and full costs.",
+      "principles": [
+        "Begin with accepted personal outcomes",
+        "Compare shared resources across different jobs",
+        "Keep originals and purpose-specific views connected",
+        "Distinguish personal connections from collective comparison",
+        "Define beneficiary and sharing terms",
+        "Verify continuity when tools change"
+      ],
+      "scope": "A conceptual personal information-value framework, not guaranteed appreciation, unrestricted retention, a legal ownership rule or a measured market study.",
+      "related_concepts": [
+        "capability-economics",
+        "capture-for-unknown-future-value",
+        "adaptive-information-retrieval",
+        "liquid-software",
+        "degrees-of-decision-freedom",
+        "outcome-verification"
+      ],
+      "related_papers": [],
+      "related_external_work": [
+        {
+          "source_id": "S56",
+          "title": "Jobs to Be Done Theory",
+          "url": "https://www.christenseninstitute.org/theory/jobs-to-be-done/"
+        },
+        {
+          "source_id": "S57",
+          "title": "Economies of Scope",
+          "url": "https://www.jstor.org/stable/1815729"
+        },
+        {
+          "source_id": "S05",
+          "title": "Local-first software: You own your data, in spite of the cloud",
+          "url": "https://www.inkandswitch.com/essay/local-first/"
+        }
+      ],
+      "publications": [
+        {
+          "id": "personal-information-economics-original",
+          "source_version": null,
+          "status": "published",
+          "url": "https://valto.github.io/liquid/whitepapers/personal-information-economics/",
+          "publication_date": "2026-12-07"
+        }
+      ],
+      "revision_source": {
+        "source_id": "S55",
+        "edition": null,
+        "edition_date": "2026-12"
+      }
+    },
+    {
+      "origin_date": null,
+      "publication_date": "2026-12-07",
+      "modified": "2026-12-07",
+      "content_license": "https://creativecommons.org/licenses/by/4.0/",
+      "id": "personal-information-economics-original",
+      "path": "whitepapers/personal-information-economics/",
+      "title": "The Economics of Personal Information and Intelligence",
+      "description": "The complete six-page December 2026 source on personal reuse, information value, selected exchange and continuity across tools.",
+      "source": "whitepapers/personal-information-economics/overview.md",
+      "markdown": "content/whitepapers/personal-information-economics/overview.md",
+      "pdf": "whitepapers/personal-information-economics/original-december-2026.pdf",
+      "kind": "paper",
+      "status": "published",
+      "version": "0.1.0",
+      "source_edition_date": "2026-12",
+      "source_edition_version": null,
+      "attribution": "Originator and primary source: Valto Loikkanen · AI-assisted editorial overview",
+      "citation": "Loikkanen, Valto (originator and primary source). The Economics of Personal Information and Intelligence. Conceptual whitepaper, December 2026. Organized and edited with AI assistance; source version unspecified."
+    },
+    {
+      "origin_date": null,
+      "publication_date": "2026-12-07",
+      "modified": "2026-12-07",
+      "content_license": "https://creativecommons.org/licenses/by/4.0/",
+      "id": "personal-information-economics-transcript",
+      "path": "whitepapers/personal-information-economics/text/",
+      "title": "Personal Information Economics — complete source transcription",
+      "description": "All six physical pages of the original with extracted wording and page boundaries preserved; visual presentation remains in the PDF.",
+      "source": "whitepapers/personal-information-economics/original-transcript.txt",
+      "markdown": "content/whitepapers/personal-information-economics/original-transcript.txt",
+      "pdf": "whitepapers/personal-information-economics/original-december-2026.pdf",
+      "kind": "transcript",
+      "status": "published",
+      "version": "0.1.0",
+      "source_edition_date": "2026-12",
+      "source_edition_version": null,
+      "attribution": "Originator and primary source: Valto Loikkanen · Supplied original source",
+      "citation": "Loikkanen, Valto (originator and primary source). The Economics of Personal Information and Intelligence. Conceptual whitepaper, December 2026. Organized and edited with AI assistance; source version unspecified.",
+      "mode": "transcript"
     }
   ],
   "files": [
@@ -2161,6 +2390,16 @@
       "source": "concepts/papers/outcome-verification-v0.1.0.pdf",
       "destination": "concepts/outcome-verification/v0.1.0.pdf",
       "sha256": "6e473c738ef7486acb7b0fdcb0af0cf4679f9f671855d28ef870641a05f37ca1"
+    },
+    {
+      "source": "whitepapers/personal-information-economics/original-december-2026.pdf",
+      "destination": "whitepapers/personal-information-economics/original-december-2026.pdf",
+      "sha256": "c26c54cac9e5ea339584a0d0b1841f2a9390a64943ac67ae2df2aa2fa8fd84ce"
+    },
+    {
+      "source": "concepts/papers/outcome-verification-v0.2.0.pdf",
+      "destination": "concepts/outcome-verification/v0.2.0.pdf",
+      "sha256": "60a9e4f6ad840bc354e21eba19528ee1ea026db6fe64b76b526e9c73c6c3f120"
     }
   ]
 }

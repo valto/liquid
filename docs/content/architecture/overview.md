@@ -41,6 +41,14 @@ Its decision questions are **why, what, who, how, when, verification and learnin
 
 CRD preserves capability meaning; Skills guide use; agents orchestrate; software or declared structures implement suitable parts. The proposed Reasoning Compilation Skill has its own requirements and governance. Describing this arrangement does not establish its implementation or authorize a deployment.
 
+## Personal continuity and a bounded information exchange
+
+The [Personal Information Economics source](https://valto.github.io/liquid/whitepapers/personal-information-economics/) explains why a person's appropriate originals and context may remain useful across changing execution tools. Personal interconnectedness and collective comparability are complementary: an authorized observation can contribute to a benchmark, and the returned insight can enrich personal understanding.
+
+Specify the represented principal, contributed information, purpose, recipient, permitted uses, retention and expected result. A running-time comparison, for example, need not disclose the complete training archive. Keep the returned insight, original observation and inferred explanation distinguishable. This is an illustrative interaction boundary, not a mandatory schema or a demonstrated privacy-preserving protocol.
+
+The source's proposed originator-as-beneficiary principle preserves co-creation and other people's legitimate interests. Technical access or possession of a copy does not supply authority to share it. Test source accessibility, relationships, metadata, useful retrieval and recovery when changing a realization.
+
 ## Examine the integrated model
 
 This is a reference architecture for testing. It is not a deployed system or a new mandatory protocol. [Research draft 15](https://valto.github.io/liquid/whitepapers/drafts/15-the-architecture-of-an-intelligence-native-world/) develops the boundaries and research questions. [Draft 14](https://valto.github.io/liquid/whitepapers/drafts/14-from-software-centric-to-information-centric-computing/) addresses transition from existing systems.

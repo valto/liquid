@@ -24,6 +24,10 @@ The Continuous Intelligence companion adds persistent understanding: retain evid
 
 The Optivian example describes maintained deal context and selective access to originals. Its token reduction is vendor-reported, not an independently validated universal advantage. Preparation, updates, coverage and answer quality remain part of the comparison. Repetition may justify selective caching rather than complete extraction.
 
+## Connect personal context and collective comparison
+
+[Personal Information Economics](https://valto.github.io/liquid/whitepapers/personal-information-economics/) distinguishes connections within one person's history from comparisons across people. A returned benchmark can enrich personal understanding. A useful extraction may omit context; preserve its basis and treat new explanations as hypotheses. Potential future usefulness remains subject to retention purpose, rights and costs.
+
 ## Examine a changing question
 
 Imagine a team initially asking for dates from a document collection, then asking which decisions changed and why. Preserved originals can support the second inquiry; a date-only index cannot reconstruct discarded reasoning. New interpretations should remain attributable to their sources and expose gaps instead of inventing certainty.
@@ -36,6 +40,7 @@ Retiring a derived optimization does not authorize source deletion. Preservation
 2. [Adaptive Information Retrieval](https://valto.github.io/liquid/concepts/adaptive-information-retrieval/). Compare retrieval strategies and retained understanding.
 3. [Layered Intelligence Cycles](https://valto.github.io/liquid/concepts/layered-intelligence-cycles/). See how different reviews reuse evidence and assessments.
 4. [Continuous Intelligence, Adaptive Evolution, and Stable Experience](https://valto.github.io/liquid/whitepapers/continuous-intelligence/). Read sections 2.2 and 7.3 and their vendor-evidence limits.
+5. [Personal Information Economics](https://valto.github.io/liquid/concepts/personal-information-economics/). Connect useful views, personal context and collective comparison.
 
 ## Questions to explore
 

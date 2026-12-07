@@ -16,6 +16,12 @@ Retaining an appropriate original can preserve future options without immediatel
 
 Count preservation costs, rights, retention and future reprocessing alongside useful retrieval value. Retiring a derived optimization does not confer permission to delete its source. This distinction supports selective investment; it is not a claim that all information should be collected or that all upfront processing is unnecessary.
 
+## Preserve context through purpose-specific views
+
+The [Personal Information Economics paper](https://valto.github.io/liquid/whitepapers/personal-information-economics/) uses a photograph's crop and an out-of-context quotation to explain selective loss. A useful derivative can omit evidence needed for a later question. Lossless representations and source-native structured records can preserve information; structure itself is not the problem. A generated reconstruction cannot establish discarded historical evidence.
+
+New circumstances, future events or better interpretation may reveal additional uses for retained material. This is potential usefulness, not guaranteed appreciation or a reason to collect everything. Keep relevance, discoverability, provenance, consent and retention costs in the preservation decision.
+
 ## Test future usefulness
 
 Ask new questions against retained evidence, record what can and cannot be concluded, and compare the value and cost of preservation. Visible bird behavior, for example, may support an observation without establishing actual health.

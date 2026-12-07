@@ -7,6 +7,7 @@ Information provides continuity. Human decisions define the boundaries.
 Read a general introduction or explore what the resource means for your role. Each guide includes a focused summary, a reading path and a prompt to give your agent.
 
 - [General understanding](https://valto.github.io/liquid/readers/general/): Understand the foundations, how the ideas fit together and what remains to be tested.
+- [Individuals and personal agents](https://valto.github.io/liquid/readers/individuals-personal-agents/): Understand lifetime information value, useful views, selected comparisons and changing tools while keeping your information useful.
 - [Business leaders](https://valto.github.io/liquid/readers/business-leaders/): Examine earlier accepted value, durable organizational knowledge, delegation and the ability to change direction.
 - [Finance and investment](https://valto.github.io/liquid/readers/finance-investment/): Compare feasible strategies using future demand, timing, full lifecycle costs, uncertainty and reversibility.
 - [Product and engineering](https://valto.github.io/liquid/readers/product-engineering/): Understand stable meaning, evolving contracts, contextual interfaces and selective agent, software and hybrid realizations.
@@ -33,6 +34,8 @@ Start with [Beyond the Constraints of Software](https://valto.github.io/liquid/w
 The [33-page expanded economics paper, version 3.0](https://valto.github.io/liquid/whitepapers/economics-of-execution/v3/) and [Capability Economics](https://valto.github.io/liquid/concepts/capability-economics/) examine cumulative net value, time to value, lifecycle costs and reversible implementation choices.
 
 The [Continuous Intelligence companion](https://valto.github.io/liquid/whitepapers/continuous-intelligence/) adds review cycles, learning about the learning process, parallel versions, selective reasoning compilation and customer outcome verification. Its principle is **continuous intelligence, adaptive evolution, stable operation and experience**. Read the complete supplied PDF or Markdown with diagrams, then explore six related concept papers independently.
+
+The [Personal Information Economics paper](https://valto.github.io/liquid/whitepapers/personal-information-economics/) adds the personal perspective: reuse resources across jobs, distinguish personal connections from collective comparison, preserve context in useful views, and examine information continuity and subscription dependency. Start with [individuals and personal agents](https://valto.github.io/liquid/readers/individuals-personal-agents/) for a focused explanation and agent handoff.
 
 ## Explore and maintain
 

@@ -44,3 +44,5 @@ node scripts/check_reader_tools.mjs
 After a change confined to print styling, use `node scripts/check_reader_tools.mjs --print-only` to check and render the affected print outputs without repeating unchanged interaction checks.
 
 The check requires the existing Playwright Core and Chrome installation. Override `PLAYWRIGHT_CORE_PATH`, `CHROME_PATH` or `LIQUID_PREVIEW_PORT` when needed; it starts and stops its own loopback preview server.
+
+Valto approved implementing and publishing Personal Information Economics and its related additions on 7 December 2026. Release v0.5.0 retains the supplied month-only source date and unspecified paper version, with editorial page versions and actual publication dates recorded separately. The updated Outcome Verification text has a new PDF edition; its prior PDF remains immutable.
