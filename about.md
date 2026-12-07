@@ -31,3 +31,10 @@ The [33-page economics version 3.0](https://valto.github.io/liquid/whitepapers/e
 The [Continuous Intelligence companion](https://valto.github.io/liquid/whitepapers/continuous-intelligence/), version 1.0, is dated 28 November 2026 and credits Valto as concept source. Its original PDF, Markdown, three SVG diagrams and source ZIP are retained unchanged. The original bytes do not establish an additional writing model or license grant. The overview, six concept research papers and reader-guide revisions are additional AI-assisted work.
 
 Valto approved publication of the combined v0.4.0 update under CC BY 4.0 on 28 November 2026, including the complete original and source package, six concept papers, related revisions and seven reader guides with tailored agent prompts. The grant is recorded separately from the unchanged original bytes. The existing approved releases and grants retain their own scope. Source edition, conceptual origin and actual website publication are separate matters; a proposal or vendor description is not independent deployment evidence.
+
+
+## Personal information economics
+
+The [Personal Information Economics paper](https://valto.github.io/liquid/whitepapers/personal-information-economics/) credits Valto as originator and primary source and prints December 2026 without an exact day or edition number. Its final attribution reports AI-assisted organization/editing, with no external literature review or empirical validation. Its original PDF and page-separated transcription remain unchanged. The related concept, personal reader guide and targeted revisions are additional AI-assisted synthesis.
+
+Valto instructed making and publishing these additions on 7 December 2026 through the existing CC BY 4.0 content and MIT publishing-code terms. This grant is recorded separately from the original PDF and month-only source date. Earlier releases retain their own scope. Potential future value, selected information exchange and subscription dependency remain qualified conceptual claims.

@@ -41,9 +41,61 @@
       "url": "https://valto.github.io/liquid/readers/general/",
       "markdown_url": "https://valto.github.io/liquid/content/readers/general.md",
       "prompt_url": "https://valto.github.io/liquid/readers/general/agent-prompt.txt",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "status": "reader-guide",
-      "publication_date": "2026-11-28"
+      "publication_date": "2026-12-07"
+    },
+    {
+      "slug": "individuals-personal-agents",
+      "label": "Individuals and personal agents",
+      "perspective": "an individual considering their own information, applications and personal agents",
+      "question": "How can my information remain useful across my life while my applications, services and agents change?",
+      "focus": [
+        "Lifetime source continuity, personal reuse and complete costs across different jobs.",
+        "Purpose-specific views, personal connections and collective comparisons with evidence limits.",
+        "Actual sharing authority, selected exchanges, information access and the costs of changing tools."
+      ],
+      "reading": [
+        {
+          "id": "personal-information-economics",
+          "why": "Understand the personal value mechanisms and their qualifications.",
+          "url": "https://valto.github.io/liquid/concepts/personal-information-economics/"
+        },
+        {
+          "id": "capture-for-unknown-future-value",
+          "why": "Preserve appropriate source context for later questions.",
+          "url": "https://valto.github.io/liquid/concepts/capture-for-unknown-future-value/"
+        },
+        {
+          "id": "liquid-software",
+          "why": "Separate information continuity from implementation choices.",
+          "url": "https://valto.github.io/liquid/concepts/liquid-software/"
+        },
+        {
+          "id": "capability-economics",
+          "why": "Compare feasible alternatives and full costs.",
+          "url": "https://valto.github.io/liquid/concepts/capability-economics/"
+        },
+        {
+          "id": "degrees-of-decision-freedom",
+          "why": "Respect delegated choices and reserved sharing decisions.",
+          "url": "https://valto.github.io/liquid/concepts/degrees-of-decision-freedom/"
+        },
+        {
+          "id": "personal-information-economics-original",
+          "why": "Read the complete six-page source and its stated scope.",
+          "url": "https://valto.github.io/liquid/whitepapers/personal-information-economics/"
+        }
+      ],
+      "id": "reader-individuals-personal-agents",
+      "title": "Liquid Software for individuals and personal agents",
+      "description": "Understand lifetime information value, useful views, selected comparisons and changing tools while keeping your information useful.",
+      "url": "https://valto.github.io/liquid/readers/individuals-personal-agents/",
+      "markdown_url": "https://valto.github.io/liquid/content/readers/individuals-personal-agents.md",
+      "prompt_url": "https://valto.github.io/liquid/readers/individuals-personal-agents/agent-prompt.txt",
+      "version": "0.1.0",
+      "status": "reader-guide",
+      "publication_date": "2026-12-07"
     },
     {
       "slug": "business-leaders",
@@ -122,6 +174,11 @@
           "id": "continuous-intelligence",
           "why": "Read chapter 4 and the measurement limits.",
           "url": "https://valto.github.io/liquid/whitepapers/continuous-intelligence/"
+        },
+        {
+          "id": "personal-information-economics",
+          "why": "Examine shared resources, service utility and information access.",
+          "url": "https://valto.github.io/liquid/concepts/personal-information-economics/"
         }
       ],
       "id": "reader-finance-investment",
@@ -130,9 +187,9 @@
       "url": "https://valto.github.io/liquid/readers/finance-investment/",
       "markdown_url": "https://valto.github.io/liquid/content/readers/finance-investment.md",
       "prompt_url": "https://valto.github.io/liquid/readers/finance-investment/agent-prompt.txt",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "status": "reader-guide",
-      "publication_date": "2026-11-28"
+      "publication_date": "2026-12-07"
     },
     {
       "slug": "product-engineering",
@@ -211,6 +268,11 @@
           "id": "continuous-intelligence",
           "why": "Read sections 2.2 and 7.3 and their vendor-evidence limits.",
           "url": "https://valto.github.io/liquid/whitepapers/continuous-intelligence/"
+        },
+        {
+          "id": "personal-information-economics",
+          "why": "Connect useful views, personal context and collective comparison.",
+          "url": "https://valto.github.io/liquid/concepts/personal-information-economics/"
         }
       ],
       "id": "reader-data-knowledge",
@@ -219,9 +281,9 @@
       "url": "https://valto.github.io/liquid/readers/data-knowledge/",
       "markdown_url": "https://valto.github.io/liquid/content/readers/data-knowledge.md",
       "prompt_url": "https://valto.github.io/liquid/readers/data-knowledge/agent-prompt.txt",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "status": "reader-guide",
-      "publication_date": "2026-11-28"
+      "publication_date": "2026-12-07"
     },
     {
       "slug": "governance-policy",
@@ -253,6 +315,11 @@
           "id": "continuous-intelligence",
           "why": "Read sections 4.3, 6.3, 9.2 and scenario D.",
           "url": "https://valto.github.io/liquid/whitepapers/continuous-intelligence/"
+        },
+        {
+          "id": "personal-information-economics",
+          "why": "Define beneficiary, contributed information, permitted uses and retention.",
+          "url": "https://valto.github.io/liquid/concepts/personal-information-economics/"
         }
       ],
       "id": "reader-governance-policy",
@@ -261,9 +328,9 @@
       "url": "https://valto.github.io/liquid/readers/governance-policy/",
       "markdown_url": "https://valto.github.io/liquid/content/readers/governance-policy.md",
       "prompt_url": "https://valto.github.io/liquid/readers/governance-policy/agent-prompt.txt",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "status": "reader-guide",
-      "publication_date": "2026-11-28"
+      "publication_date": "2026-12-07"
     },
     {
       "slug": "research-education",

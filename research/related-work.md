@@ -54,6 +54,16 @@ The supplied [Continuous Intelligence companion](https://valto.github.io/liquid/
 
 The exact source bytes, read scopes and unresolved claims are recorded in the private source register. Extending established UX and delivery patterns into the whole proposed architecture remains a research question. Economic examples and vendor task results should retain their populations, baselines and accounting limits.
 
+## Sources for personal information economics
+
+The supplied [Personal Information Economics paper](https://valto.github.io/liquid/whitepapers/personal-information-economics/) is a same-origin conceptual position paper dated December 2026. All six physical pages and eight sections were read. It explicitly reports AI-assisted editing, with no external literature review or empirical validation. Its original discussion was not separately supplied.
+
+- **Jobs to Be Done Theory** — Clayton Christensen Institute. Complete main explanation read on 7 December 2026; linked videos, books and publications not reviewed. Its progress-in-circumstances framing is prior work; its cases do not validate this proposal. [Original](https://www.christenseninstitute.org/theory/jobs-to-be-done/).
+- **Economies of Scope** — John C. Panzar and Robert D. Willig, American Economic Review 71(2), 1981, pp. 268–272. Bibliographic record and search-visible opening definition consulted; full formal derivation unavailable to this review. [Original](https://www.jstor.org/stable/1815729).
+- **Local-first software** — the existing 2019 source above, reused at the introduction, seven ideals, architecture comparison and conclusion scope. Historical product examples are not current vendor assessments.
+
+Personal agentic reuse, potential future information value and subscription dependency remain claims and mechanisms for evaluation. No guaranteed financial appreciation, market prevalence or universal superiority is inferred.
+
 ## Evidence and further work
 
 The papers identify actual source editions and research limits. Some long works were consulted in relevant sections; cited implementation comparisons are not independent tests of the complete vision. Controlled experiments should compare quality, total effort, latency, cost, permission compliance, recovery and switching between realizations.

@@ -34,12 +34,17 @@ Capability Economics first excludes paths that fail required quality, authority,
 
 This guide identifies architectural questions. It does not interpret a jurisdiction's law. Applying the framework in a regulated setting requires the actual obligations and evidence relevant to that setting.
 
+## Define the terms of selected information exchange
+
+[Personal Information Economics](https://valto.github.io/liquid/whitepapers/personal-information-economics/) proposes the originator as primary beneficiary while respecting co-creation and other interests. Define what is contributed, to whom, for what use and retention, and what result returns. Analysis permission does not authorize disclosure. A useful benchmark need not require the person's full archive.
+
 ## A short reading path
 
 1. [Degrees of Decision Freedom](https://valto.github.io/liquid/concepts/degrees-of-decision-freedom/). Understand delegation and retained human decisions.
 2. [An Intelligence-Native Reference Architecture](https://valto.github.io/liquid/architecture/). Identify principal, evidence and governance boundaries.
 3. [Parallel Realizations](https://valto.github.io/liquid/concepts/parallel-realizations/). Examine compatibility, adoption and retirement obligations.
 4. [Continuous Intelligence, Adaptive Evolution, and Stable Experience](https://valto.github.io/liquid/whitepapers/continuous-intelligence/). Read sections 4.3, 6.3, 9.2 and scenario D.
+5. [Personal Information Economics](https://valto.github.io/liquid/concepts/personal-information-economics/). Define beneficiary, contributed information, permitted uses and retention.
 
 ## Questions to explore
 

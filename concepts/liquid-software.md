@@ -27,6 +27,12 @@ Sensing, learning, reviewing, releasing and adopting can proceed at different ra
 
 [Parallel Realizations](https://valto.github.io/liquid/concepts/parallel-realizations/) allows a candidate to be tested, released to a bounded context or retained alongside an existing version. Release, adoption and retirement are separate decisions. Multiple active versions can be justified by different tasks and preferences, subject to compatibility and support costs.
 
+## Give personal information a life across tools
+
+[Personal Information Economics](https://valto.github.io/liquid/concepts/personal-information-economics/) explains the personal value of separating information continuity from implementation choice. Appropriate originals, context and accepted commitments can support different jobs and generations of tools. An independently controlled information layer may reduce repeated relocation of history, subject to actual interoperability, permissions, security and recovery.
+
+Verify that a replacement preserves usable records, relationships, metadata and retrieval. A completed export alone is insufficient. Familiar applications and persistent services remain valid choices when their accepted outcomes and complete costs justify them.
+
 ## Read further
 
 [Research draft 04](https://valto.github.io/liquid/whitepapers/drafts/04-liquid-software/) develops this concept, examples, limits and research questions.

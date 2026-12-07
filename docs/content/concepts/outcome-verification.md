@@ -40,6 +40,12 @@ Customer evidence can reveal harm caused by an intended improvement: lost shortc
 
 Measures can include task success, customer-reported resolution, recurring requests, support burden, retention, quality and disruption. Their meaning depends on population, task, channel access and observation period. Avoid inferring causation from adoption counts or self-selected cohorts alone.
 
+## Verify personal value and freedom to change tools
+
+The [Personal Information Economics paper](https://valto.github.io/liquid/whitepapers/personal-information-economics/) distinguishes software utility from dependence on continued information access. A retained subscription might perform useful work, provide storage or readiness, or avoid a risky move. Payment and interface activity alone cannot distinguish these explanations.
+
+For a person changing tools, test whether useful records, metadata, relationships, context and retrieval survive. Compare the original need, accepted benefits, transition effort, recovery and continuing support. A successful export is part of the evidence, not proof of equivalent use. The source proposes this dependency mechanism without estimating its prevalence.
+
 ## Research and limits
 
 Define a baseline and accepted outcome before changing the experience. Record competing explanations, negative outcomes and what evidence would change the conclusion. A beneficiary's account can be material evidence while remaining contextual, incomplete or contested.
@@ -48,6 +54,6 @@ The loop can support a decision to retain, revise, expand or withdraw an alterna
 
 ## Sources and connections
 
-Conceptual source: Valto Loikkanen. AI-assisted concept paper, version 0.1.0; research draft. Main source: [Continuous Intelligence, chapter 8 and the research agenda](https://valto.github.io/liquid/whitepapers/continuous-intelligence/source/). Primary project descriptions: [Pulse CXM](https://www.pulsecxm.com/) and [Talking Products and Venues](https://valto.github.io/projects/talking-products-venues.html). The complete public descriptions were read; demo access and live product capabilities were not independently tested.
+Conceptual source: Valto Loikkanen. AI-assisted concept paper, version 0.2.0; research draft. Main source: [Continuous Intelligence, chapter 8 and the research agenda](https://valto.github.io/liquid/whitepapers/continuous-intelligence/source/). Primary project descriptions: [Pulse CXM](https://www.pulsecxm.com/) and [Talking Products and Venues](https://valto.github.io/projects/talking-products-venues.html). The complete public descriptions were read; demo access and live product capabilities were not independently tested. The personal continuity extension comes from [The Economics of Personal Information and Intelligence](https://valto.github.io/liquid/whitepapers/personal-information-economics/), December 2026, physical pages 5–6. The full six-page source was read; no exact source day or version is inferred.
 
 [Layered Intelligence Cycles](https://valto.github.io/liquid/concepts/layered-intelligence-cycles/) organizes review. [Stability-Aware Evolution](https://valto.github.io/liquid/concepts/stability-aware-evolution/) assesses transition effects. These concepts can be examined independently of any named information framework or vendor.

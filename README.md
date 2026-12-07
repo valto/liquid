@@ -28,6 +28,8 @@ The [33-page expanded economics paper, version 3.0](https://valto.github.io/liqu
 
 The [Continuous Intelligence companion](https://valto.github.io/liquid/whitepapers/continuous-intelligence/) adds review cycles, learning about the learning process, parallel versions, selective reasoning compilation and customer outcome verification. Its principle is **continuous intelligence, adaptive evolution, stable operation and experience**. Read the complete supplied PDF or Markdown with diagrams, then explore six related concept papers independently.
 
+The [Personal Information Economics paper](https://valto.github.io/liquid/whitepapers/personal-information-economics/) adds the personal perspective: reuse resources across jobs, distinguish personal connections from collective comparison, preserve context in useful views, and examine information continuity and subscription dependency. Start with [individuals and personal agents](https://valto.github.io/liquid/readers/individuals-personal-agents/) for a focused explanation and agent handoff.
+
 ## Explore and maintain
 
 This repository is the public source for the project. Definitions, examples and related research remain attributable and independently versioned. See [principles](https://valto.github.io/liquid/principles/), the [glossary](https://valto.github.io/liquid/glossary/) and [attribution](https://valto.github.io/liquid/about/).

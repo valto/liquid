@@ -89,3 +89,18 @@ These economic terms are developed from [The Economics of Execution, version 2.0
 **Pulse CXM:** the named customer-side application context for signals, coordinated actions, execution and verified improvement; complementary to broader EIOS organizational continuity and PIOS personal context.
 
 These additional terms are developed from [Continuous Intelligence, Adaptive Evolution, and Stable Experience](https://valto.github.io/liquid/whitepapers/continuous-intelligence/), version 1.0, 28 November 2026. They are source-attributed proposals rather than a new mandatory protocol or evidence of the complete architecture's deployment.
+
+
+**Economies of scale:** cost advantages associated with more comparable output; not a mechanism exclusive to entities.
+
+**Economies of scope:** cost advantages that can arise from sharing resources across different activities; both individuals and entities may benefit.
+
+**Personal interconnectedness:** connections across diverse information about the same person and their changing circumstances; inferred explanations require evaluation.
+
+**Collective comparability:** value created by combining sufficiently comparable contributions from different people, such as a relevant benchmark.
+
+**Purpose-specific derivation:** a summary, extraction or other view formed for a particular use. Preserve its relationship to source evidence; selective loss is distinct from structure itself.
+
+**Information-dependent retention:** continued service use or payment motivated partly by access to accumulated information or the cost and risk of moving it. This explanatory term does not diagnose every subscription or establish its market prevalence.
+
+**Personal information economics:** examining personal information value, costs, dependencies and governing interests across needs and time, independently of a particular software implementation.

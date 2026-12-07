@@ -42,4 +42,6 @@ The resource is conceptual and AI-assisted. Its economic figures are illustrativ
 - What evidence and prior decisions would let an agent understand the need?
 - What should the system learn, and what would justify changing my current experience?
 
+[Explore individuals and personal agents](https://valto.github.io/liquid/readers/individuals-personal-agents/) for the lifetime-information argument.
+
 [Choose another perspective](https://valto.github.io/liquid/start/) when you want to examine the business, technical or governance implications.

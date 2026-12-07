@@ -4,6 +4,14 @@
 
 Retain appropriate source evidence, accepted revisions and provenance. Distinguish an original, an interpretation and a derived retrieval structure. Preservation remains governed by purpose, rights and resources.
 
+## Connect information value to its beneficiary
+
+Treat the source's originator-as-primary-beneficiary position as a design principle while respecting co-creation, legitimate interests and actual authority. Personal connections and collective comparisons can add different value. Define the purpose and terms of selected information exchange without assuming access to the person's entire archive.
+
+## Verify continuity when tools change
+
+Compare active utility, storage or readiness, and dependence on continued information access. Demonstrate useful source access, context, relationships, retrieval and recovery across a transition. These principles are developed from [Personal Information Economics](https://valto.github.io/liquid/whitepapers/personal-information-economics/); future usefulness and reduced dependency are proposals to evaluate.
+
 ## Keep meaningful human authority
 
 Make delegation, prior decisions and reserved choices understandable. Technical availability is not permission. Operational autonomy stays within the principal's actual authority and applicable commitments.

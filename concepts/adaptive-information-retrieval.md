@@ -33,6 +33,12 @@ Persisting evidence, propositions, assessments and decisions can reduce repeated
 The [Continuous Intelligence companion](https://valto.github.io/liquid/whitepapers/continuous-intelligence/) cites Optivian's maintained deal-context example. Its reported token reduction illustrates a possible preprocessing benefit, rather than independently establishing universal superiority. Preparation, updates, coverage, raw-source access and accepted answer quality belong in the comparison alongside query costs.
 
 
+## Retrieve a useful view without replacing its basis
+
+A purpose-specific summary or extraction should identify its source and relevant context. Personal connections combine diverse information about one person; collective comparison combines sufficiently comparable contributions from different people. A returned benchmark can enrich personal understanding, while remaining distinguishable from original observations and uncertain explanations.
+
+[Personal Information Economics](https://valto.github.io/liquid/concepts/personal-information-economics/) develops these complementary value mechanisms. A new retrieval view does not authorize wider collection or disclosure, and an inference does not become canonical merely because it is useful.
+
 ## Read further
 
 [Research draft 07](https://valto.github.io/liquid/whitepapers/drafts/07-adaptive-information-retrieval/) develops this concept, examples, limits and research questions.

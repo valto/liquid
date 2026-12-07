@@ -77,6 +77,7 @@ Resource foundations:
 - Begin with languages, formats and shared meaning. A schema may be generated, inferred or negotiated where useful. Accurately distinguish a proposed interaction from the guarantees of a specific claimed protocol implementation.
 - Compare feasible strategies by cumulative net value, timing, full lifecycle costs and retained flexibility. Some quality, safety, authority and reliability requirements must be satisfied before first use.
 - Source preservation and processing investment are distinct. Derived structures retain their provenance and do not acquire source authority through convenience or location.
+- Personal information can support different jobs across time. Compare full shared costs, distinguish personal connections from collective comparisons, and define the terms of selected information exchange. Potential future usefulness is not guaranteed appreciation.
 - Sensing, learning, reviewing, releasing and adopting can run at different rates. Review purpose and depth matter as well as cadence; a trigger calls for review within its authority.
 - Stable operations and familiar experiences have value. Compare transitions and parallel support costs; a released alternative need not replace the current experience for everyone.
 - Compile only formally checkable reasoning under explicit assumptions, validation and invalidation conditions. Deterministic execution alone does not establish truth or correctness.
@@ -84,7 +85,7 @@ Resource foundations:
 
 Attribution and evidence:
 - Valto Loikkanen is the conceptual source. The writing and research are AI-assisted.
-- Distinguish the supplied umbrella paper, Economics of Execution v3 and Continuous Intelligence companion from the labeled companion research drafts and these reader guides. The new companion's supplied PDF and Markdown have the same conceptual origin.
+- Distinguish the supplied umbrella paper, Economics of Execution v3, Continuous Intelligence companion and Personal Information Economics source from the labeled companion research drafts and these reader guides. The personal source prints December 2026 without an exact day or source version; publication dates and editorial versions remain separate. These sources share conceptual lineage rather than independently validating one another.
 - Worked numbers and scenarios are illustrative. This body of work does not establish deployment or independent validation of the whole framework. Related original sources have their own claims, methods and limits.
 - Report which pages and source sections you actually read. State any access limitation rather than implying you read unavailable material. Keep source facts, interpretations, proposals, examples and unknowns distinguishable.
 

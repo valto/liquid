@@ -1,0 +1,266 @@
+WHITEPAPER / PERSONAL INFORMATION ECONOMICS
+
+
+CONCEPTUAL WHITEPAPER / DECEMBER 2026
+
+
+
+
+The Economics of
+Personal Information
+and Intelligence
+Why software becomes optional, information compounds in value, and the
+individual should be its primary beneficiary.
+Valto Loikkanen | Originator and primary source
+
+
+Abstract
+The traditional software and data economy has been shaped by economies of scale: standardized
+solutions for common needs and standardized data for collective analysis. These approaches create
+genuine value, but their underlying assumptions do not necessarily serve the economic interests of
+individuals.
+
+Agentic intelligence makes economies of scope increasingly viable. Instead of accumulating
+applications, an individual can accumulate information and reuse intelligence, skills and
+infrastructure across many different purposes. This changes the relationship between software,
+data, ownership and value creation.
+
+This paper proposes an individual-centric information economy in which rich original information is
+preserved independently of software, structured representations are derived for specific purposes,
+and collective insights are obtained through deliberate value exchange. It also examines how
+software subscriptions can monetize dependency on stored information rather than the utility of
+software itself.
+
+The job is the constant. Software is a variable. Information is the enduring
+asset.
+Scope: A conceptual position paper based on Loikkanen’s original reasoning, not an empirical market study.
+
+
+
+
+                                                                               VALTO LOIKKANEN | DECEMBER 2026   •   1
+WHITEPAPER / PERSONAL INFORMATION ECONOMICS
+
+
+
+1. Software is a means, not an end
+Software that is not used creates no realized operational value. This applies equally to traditional
+applications, AI models and agents. They may possess potential utility, commercial value or
+readiness value, but their existence alone does not accomplish a meaningful job.
+
+Value arises when a process serves a purpose. The input may contain existing value; the process
+may preserve, transform or reveal it; and the output may enable a meaningful outcome. The
+information required to make this possible includes the objective, context, knowledge, skills, rules
+and instructions describing how the work should be done. Execution also requires resources, such
+as compute, energy or human effort.
+
+This is closely aligned with Jobs to Be Done (JTBD): people seek progress in their lives rather than
+products for their own sake. The agentic extension is that an individual need not commit to a
+particular product at all. Software, an agent, a human or a combination can perform the job. The
+choice should be based on the outcome, cost and reliability.
+
+Purpose → Input → Process → Output → Outcome
+
+2. Scale versus scope
+Traditional software economics favor spreading development costs across many customers with
+sufficiently similar needs. This makes predefined applications, repeatable workflows and
+standardized markets economically attractive.
+
+Economies of scope arise when shared resources reduce the cost of serving multiple different
+needs. Agentic intelligence makes this increasingly practical for individuals: the same information,
+infrastructure and capabilities can support work, learning, household management and countless
+other tasks.
+
+A personal need no longer has to constitute a market. It only has to justify the cost of addressing it.
+The two economic models can coexist: providers may achieve scale in infrastructure and tools
+while individuals achieve scope through their use.
+
+Entities benefit from economies of scale. Individuals benefit from
+economies of scope.
+
+
+
+
+                                                                 VALTO LOIKKANEN | DECEMBER 2026   •   2
+WHITEPAPER / PERSONAL INFORMATION ECONOMICS
+
+
+
+3. Rich information and the cost of structuring
+Traditional data processing often treats unstructured information as raw material from which
+useful signals must be extracted. Information outside a predefined analytical objective may be
+treated as noise. Yet noise is relative to the purpose, not necessarily an inherent property of the
+information.
+
+A conversation, photograph or recording contains many dimensions of potential value. A
+structured record typically selects certain dimensions and represents them in a form suitable for a
+particular purpose. Its advantage is efficient retrieval, comparison and processing, not necessarily
+greater informational richness.
+
+The photograph analogy
+Take a photograph and crop selected parts of it. One crop may show a person, another a building
+and another an object. Each serves a purpose. If the original and the omitted portions are
+discarded, however, the original cannot be reconstructed from the remaining crops. AI may
+generate a plausible substitute, but it cannot establish what was actually there from the surviving
+information alone.
+
+The familiar expression “taken out of context” captures an additional risk: extraction can change
+perceived meaning. A quotation can be accurate word for word yet misleading without its
+surrounding conversation. The same applies to a structured record stripped of relevant
+circumstances, assumptions or intentions.
+
+This is a property of lossy transformation, not of structure itself. Lossless formats, complete
+transcripts where appropriate, metadata and indexes can preserve or improve access to
+information without replacing the source. The error is treating a selective derivative as if it were
+the original.
+
+Keep the original. Make the crop when needed. Never confuse the crop
+with the original.
+
+Structuring versus knowledge creation
+Structure itself selects and organizes information. Processing can produce a new interpretation or
+calculation, and many comparable records can reveal patterns unavailable in any one record. Such
+derived knowledge should enrich the original information ecosystem rather than justify discarding
+its sources.
+
+
+
+
+                                                                 VALTO LOIKKANEN | DECEMBER 2026   •   3
+WHITEPAPER / PERSONAL INFORMATION ECONOMICS
+
+
+
+4. Two ways to create new information value
+Collective value: comparability
+Combining similarly structured information from many people enables rankings, averages,
+benchmarks and statistical discoveries. An individual cannot determine their position among peers
+from their own information alone. Collective analysis creates genuinely new information that
+depends on contributions from others.
+
+Personal value: interconnectedness
+Combining diverse information about the same individual creates a different form of value. It
+allows connections to be discovered between experiences, decisions, goals, circumstances and
+events over time. Collective information may establish that a runner has become slower relative to
+peers; personal context may suggest why, such as changes in sleep, work or training. These
+explanations are hypotheses to evaluate, not automatic causal conclusions.
+
+The two approaches are complementary but asymmetric. Rich originals can be distilled for
+collective comparison; collective results cannot restore discarded personal context. Collective
+discoveries can, however, be added to the personal information ecosystem as new information.
+
+
+5. The compounding potential of information
+The value of an information item includes what it may reveal in combination with information that
+does not yet exist. A photograph taken today may become meaningful years later because of a new
+relationship or event. A conversation may illuminate an experience that was not understood at the
+time.
+
+As diverse information accumulates, potential relationships increase. Better intelligence can
+discover additional uses for existing information, even when the original material has not changed.
+This is potential value, not a guarantee: quality, relevance, provenance, privacy and the cost of
+retention also matter.
+
+For individuals, the architectural priority should therefore be to preserve meaningful original
+information and its context when appropriate, rather than restrict storage to a schema designed
+around currently known uses. Derived structures, interpretations and links can be generated and
+retained alongside the source.
+
+Software can become obsolete as technology advances. Preserved
+information can become more valuable.
+
+
+
+
+                                                              VALTO LOIKKANEN | DECEMBER 2026   •   4
+WHITEPAPER / PERSONAL INFORMATION ECONOMICS
+
+
+
+6. The originator as primary beneficiary
+The proposed normative principle is that the originator of information should be its primary
+beneficiary. Individuals should be able to use their own information for their own purposes without
+unnecessarily surrendering control to intermediaries. Where information is co-created or concerns
+others, their legitimate rights and interests must also be respected.
+
+Collective value creation is a voluntary exchange: an individual contributes selected information
+and receives something otherwise unavailable. A runner may share a time to obtain a peer ranking;
+a household may share a consumption figure to obtain a relevant benchmark. The rich originals
+need not be transferred. Privacy-preserving computation may sometimes remove the need to
+transfer even the selected records.
+
+The terms of exchange matter: the purpose, information contributed, recipients, permitted uses,
+retention and value received. Information may be copied without losing possession, but sharing
+can diminish privacy, exclusivity and practical control. The returned insight becomes another asset
+in the individual’s information ecosystem.
+
+
+7. The hidden economics of subscriptions
+An unused software subscription illustrates a particularly important distinction between provider
+revenue and customer value. People may continue paying for an application they no longer use
+because their documents, messages, history or other valuable information remain inside it.
+Cancelling can threaten access, continuity or the ability to reuse that information.
+
+In these cases the customer is not paying for an active software process. They are paying to
+preserve access to information they have accumulated, or to avoid the cost and risk of moving it.
+Some subscriptions legitimately provide storage, security or standby services, and the prevalence
+of data-driven retention would require empirical validation. Nevertheless, the mechanism itself is
+clear.
+
+Retention can therefore reflect utility or dependency. Recurring revenue alone cannot distinguish
+satisfied customers from customers who feel unable to leave.
+
+Paying for access to your information is not the same as paying for
+software to do something with it.
+
+
+
+
+                                                               VALTO LOIKKANEN | DECEMBER 2026   •    5
+WHITEPAPER / PERSONAL INFORMATION ECONOMICS
+
+
+
+8. Separating information from software
+The individual-centric alternative is to separate the lifecycle of information from the lifecycle of
+software. Information can accumulate across a lifetime, subject to deliberate retention choices.
+Software can be acquired, generated, executed, maintained or discarded according to need.
+
+An independently controlled information layer allows applications and agents to access the
+relevant information under defined permissions. Changing tools need not mean migrating a
+lifetime of history. The information layer can remain stable while implementations change, subject
+to practical interoperability, security and portability requirements.
+
+This is a central economic argument for Liquid Software. If the purpose, knowledge, skills,
+constraints and information needed to execute a job exist independently of a particular
+implementation, software can increasingly become a generated or interchangeable means of
+execution. A persistent application is still justified when it offers a better outcome, cost or
+reliability.
+
+Architectural principles
+   Preserve meaningful originals with context and provenance; use derived structures and indexes
+    for retrieval and execution.
+   Keep information independently accessible, portable and under appropriate individual control.
+   Choose software or agents according to the job, not according to where information is trapped.
+   Share purpose-specific information in exchange for additional value, and retain resulting
+    insights.
+   Measure success through meaningful outcomes, net value and continuity, not application
+    usage or retention alone.
+
+Conclusion
+The historical economics of software and data favored scale. Agentic intelligence makes scope
+more viable, challenging assumptions about what should be stored, what should be standardized,
+what should be purchased and who should benefit. A personal information ecosystem is an
+enduring asset that can support both individual discovery and collective value exchange.
+
+Own the original. Preserve its richness. Trade selected information for
+additional value. Use software when it serves a meaningful purpose.
+Source and attribution: Valto Loikkanen, original conceptual discussion on software value, information economics and Liquid
+Software, December 2026. Organized and edited with AI assistance. This paper presents the originator’s thesis; no external
+literature review or empirical validation is claimed.
+
+
+
+
+                                                                               VALTO LOIKKANEN | DECEMBER 2026          •     6
+
